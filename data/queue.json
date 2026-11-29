@@ -2481,9 +2481,16 @@
       "금요일 밤, 한 주를 끝낸 몸이 가장 바라는 것도 그런 한 칸입니다."
     ],
     "question_ko": "이번 주 나를 가장 쉬게 해 준 장소는?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-11-29T12:47:43+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18085076558727012",
+        "at": "2026-11-29T12:47:43+09:00"
+      }
+    },
+    "media_id": "18085076558727012"
   },
   {
     "id": "d05",
