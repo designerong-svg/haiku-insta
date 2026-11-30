@@ -2521,9 +2521,16 @@
       "주말 아침에는 일부러 돌아가는 길을 골라도 됩니다."
     ],
     "question_ko": "오늘 일부러 돌아가 보고 싶은 길은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-11-30T13:18:41+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18079927940780439",
+        "at": "2026-11-30T13:18:41+09:00"
+      }
+    },
+    "media_id": "18079927940780439"
   },
   {
     "id": "d06",
