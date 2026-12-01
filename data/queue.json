@@ -2601,9 +2601,16 @@
       "월요일 출근길도 손에 든 하루 하나씩을 지고 건너는 다리입니다."
     ],
     "question_ko": "오늘 내 손에 들린 하루는 무엇인가요?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-02T01:42:35+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18128413360933481",
+        "at": "2026-12-02T01:42:35+09:00"
+      }
+    },
+    "media_id": "18128413360933481"
   },
   {
     "id": "d08",
