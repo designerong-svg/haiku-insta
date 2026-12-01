@@ -2561,9 +2561,16 @@
       "잠이 안 오는 밤의 작은 소리는 대개 아침이 오면 작아집니다."
     ],
     "question_ko": "잠 못 드는 밤, 머릿속을 맴도는 소리는?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-01T20:54:59+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18105339761564673",
+        "at": "2026-12-01T20:54:59+09:00"
+      }
+    },
+    "media_id": "18105339761564673"
   },
   {
     "id": "d07",
