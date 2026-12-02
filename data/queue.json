@@ -2641,9 +2641,16 @@
       "무채색 풍경 속에서 눈길을 붙드는 것을 찾아보세요."
     ],
     "question_ko": "오늘 무채색 풍경 속에서 눈에 띈 것은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:寒山落木 巻一(card1896)"
+    "status": "posted",
+    "posted_at": "2026-12-03T03:19:06+09:00",
+    "source": "aozora:寒山落木 巻一(card1896)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18105104573546465",
+        "at": "2026-12-03T03:19:06+09:00"
+      }
+    },
+    "media_id": "18105104573546465"
   },
   {
     "id": "d09",
