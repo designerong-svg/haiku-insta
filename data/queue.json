@@ -2721,9 +2721,16 @@
       "차 한 잔을 손에 쥐고 떠올리는 작은 장면 하나면 충분합니다."
     ],
     "question_ko": "떠올리면 마음이 녹는 작은 장면은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-05T13:27:08+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "17929671333200719",
+        "at": "2026-12-05T13:27:08+09:00"
+      }
+    },
+    "media_id": "17929671333200719"
   },
   {
     "id": "d11",
