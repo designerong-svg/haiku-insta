@@ -2761,9 +2761,16 @@
       "한 주를 보낸 금요일 밤에는 이런 뻔뻔한 이웃 한 명쯤 있어도 좋겠습니다."
     ],
     "question_ko": "금요일 밤 불쑥 찾아와도 반가운 사람은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-06T13:00:34+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18097602461487597",
+        "at": "2026-12-06T13:00:34+09:00"
+      }
+    },
+    "media_id": "18097602461487597"
   },
   {
     "id": "d12",
