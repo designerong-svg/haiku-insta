@@ -2801,9 +2801,16 @@
       "주말 아침의 평온은 이렇게 소박한 살림에서 옵니다."
     ],
     "question_ko": "주말 아침 나만의 소소한 일상은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-07T13:20:05+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18083402399413729",
+        "at": "2026-12-07T13:20:05+09:00"
+      }
+    },
+    "media_id": "18083402399413729"
   },
   {
     "id": "d13",
