@@ -2841,9 +2841,16 @@
       "잠 못 드는 일요일 밤, 어딘가에서 함께 깨어 있는 사람을 떠올려 봅니다."
     ],
     "question_ko": "이 밤 어딘가에서 깨어 있을 누군가에게 하고 싶은 말은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-08T17:18:00+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18072075125794990",
+        "at": "2026-12-08T17:18:00+09:00"
+      }
+    },
+    "media_id": "18072075125794990"
   },
   {
     "id": "d14",
