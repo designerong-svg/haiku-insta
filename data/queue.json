@@ -2881,9 +2881,16 @@
       "오늘 하루는 누군가를 안아 주듯 이불 한 장 덮어 주는 마음으로 시작해 보세요."
     ],
     "question_ko": "오늘 누구를 따뜻하게 안아 주고 싶으세요?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-09T16:44:22+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18226479703354280",
+        "at": "2026-12-09T16:44:22+09:00"
+      }
+    },
+    "media_id": "18226479703354280"
   },
   {
     "id": "d15",
