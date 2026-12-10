@@ -2921,9 +2921,16 @@
       "나른한 오후에는 목소리도 마음도 두건 속에 넣어 두고 싶어집니다."
     ],
     "question_ko": "오늘 점심 뒤 가장 하고 싶은 것은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-10T20:20:59+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18022873872002552",
+        "at": "2026-12-10T20:20:59+09:00"
+      }
+    },
+    "media_id": "18022873872002552"
   },
   {
     "id": "d16",
