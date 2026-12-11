@@ -3001,9 +3001,16 @@
       "따뜻한 차 한 잔 앞에서 혼자만의 아득한 시간을 가져 봅니다."
     ],
     "question_ko": "혼자 있는 시간에 가장 하고 싶은 일은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:寒山落木 巻一(card1896)"
+    "status": "posted",
+    "posted_at": "2026-12-12T01:13:09+09:00",
+    "source": "aozora:寒山落木 巻一(card1896)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18144893932723098",
+        "at": "2026-12-12T01:13:09+09:00"
+      }
+    },
+    "media_id": "18144893932723098"
   },
   {
     "id": "d19",
