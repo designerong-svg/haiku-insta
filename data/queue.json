@@ -2961,9 +2961,16 @@
       "하루를 비우고 퇴근하는 길에 무엇이 남는지 돌아보게 합니다."
     ],
     "question_ko": "오늘 다 비우고 나니 남은 것은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:寒山落木 巻一(card1896)"
+    "status": "posted",
+    "posted_at": "2026-12-11T21:07:04+09:00",
+    "source": "aozora:寒山落木 巻一(card1896)",
+    "channels_posted": {
+      "instagram": {
+        "id": "17973930045203307",
+        "at": "2026-12-11T21:07:04+09:00"
+      }
+    },
+    "media_id": "17973930045203307"
   },
   {
     "id": "d17",
