@@ -3041,9 +3041,16 @@
       "주말 아침 햇살이 오늘 어디에 닿을지 찾아보세요."
     ],
     "question_ko": "오늘 아침 햇살이 닿은 곳은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-13T00:08:27+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18103827680431220",
+        "at": "2026-12-13T00:08:27+09:00"
+      }
+    },
+    "media_id": "18103827680431220"
   },
   {
     "id": "d20",
