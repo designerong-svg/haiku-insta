@@ -3121,9 +3121,16 @@
       "월요일 출근길에도 하늘 어딘가에 길동무 하나가 걸려 있을지 모릅니다."
     ],
     "question_ko": "오늘 아침 나의 길동무는?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:寒山落木 巻一(card1896)"
+    "status": "posted",
+    "posted_at": "2026-12-16T01:52:42+09:00",
+    "source": "aozora:寒山落木 巻一(card1896)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18122310382807171",
+        "at": "2026-12-16T01:52:42+09:00"
+      }
+    },
+    "media_id": "18122310382807171"
   },
   {
     "id": "d22",
