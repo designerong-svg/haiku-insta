@@ -3161,9 +3161,16 @@
       "동지, 가장 긴 밤은 이불 속 꽃과 함께 건너면 좋겠습니다."
     ],
     "question_ko": "가장 긴 밤, 무엇과 함께 보내고 싶나요?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-17T12:19:17+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "17895656340687647",
+        "at": "2026-12-17T12:19:17+09:00"
+      }
+    },
+    "media_id": "17895656340687647"
   },
   {
     "id": "d23",
