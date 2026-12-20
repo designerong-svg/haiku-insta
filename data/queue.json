@@ -3281,9 +3281,16 @@
       "한 주를 마친 금요일 밤에는 따뜻한 한 모금이 가장 정직한 위로일 때가 있습니다."
     ],
     "question_ko": "이번 주를 마치며 건배하고 싶은 것은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-20T10:59:18+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18036021296683925",
+        "at": "2026-12-20T10:59:18+09:00"
+      }
+    },
+    "media_id": "18036021296683925"
   },
   {
     "id": "d26",
