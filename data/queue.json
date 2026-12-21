@@ -3321,9 +3321,16 @@
       "주말 아침만큼은 누구나 이불 속에서 데굴데굴 굴러도 됩니다."
     ],
     "question_ko": "오늘 아침 이불 속에서 한 생각은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-21T11:17:19+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18122594924141142",
+        "at": "2026-12-21T11:17:19+09:00"
+      }
+    },
+    "media_id": "18122594924141142"
   },
   {
     "id": "d27",
