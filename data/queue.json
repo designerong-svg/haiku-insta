@@ -3361,9 +3361,16 @@
       "잠 못 드는 일요일 밤, 해야 할 일 앞에서의 마음과도 닮았습니다."
     ],
     "question_ko": "지금 끝내고 싶은 일은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-22T12:58:20+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18143744215653769",
+        "at": "2026-12-22T12:58:20+09:00"
+      }
+    },
+    "media_id": "18143744215653769"
   },
   {
     "id": "d28",
