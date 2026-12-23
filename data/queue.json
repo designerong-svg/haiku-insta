@@ -3401,9 +3401,16 @@
       "거친 하루의 시작에서도 울림 하나를 찾아보는 시선입니다."
     ],
     "question_ko": "오늘 하루의 시작에서 들은 울림은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-23T12:23:30+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18117687788266328",
+        "at": "2026-12-23T12:23:30+09:00"
+      }
+    },
+    "media_id": "18117687788266328"
   },
   {
     "id": "d29",
