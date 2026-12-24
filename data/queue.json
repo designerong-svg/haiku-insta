@@ -3441,9 +3441,16 @@
       "연말 대청소를 끝낸 집처럼, 마음도 한 번 쓸어 둘 때입니다."
     ],
     "question_ko": "올해가 가기 전에 정리하고 싶은 것은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:寒山落木 巻一(card1896)"
+    "status": "posted",
+    "posted_at": "2026-12-24T12:25:17+09:00",
+    "source": "aozora:寒山落木 巻一(card1896)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18385904437215762",
+        "at": "2026-12-24T12:25:17+09:00"
+      }
+    },
+    "media_id": "18385904437215762"
   },
   {
     "id": "d30",
