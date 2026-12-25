@@ -3481,9 +3481,16 @@
       "한 해의 끝, 퇴근길의 허기도 떡국 한 그릇이면 풍성해집니다."
     ],
     "question_ko": "새해 첫 끼로 가장 먹고 싶은 음식은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:俳人蕪村(card57362)"
+    "status": "posted",
+    "posted_at": "2026-12-25T12:12:40+09:00",
+    "source": "aozora:俳人蕪村(card57362)",
+    "channels_posted": {
+      "instagram": {
+        "id": "18098376977698113",
+        "at": "2026-12-25T12:12:40+09:00"
+      }
+    },
+    "media_id": "18098376977698113"
   },
   {
     "id": "d31",
