@@ -3521,8 +3521,15 @@
       "마지막 날에는 올해의 마지막 한 모금을 천천히 마셔 봅니다."
     ],
     "question_ko": "올해에서 새해로 가져가고 싶은 것은?",
-    "status": "approved",
-    "posted_at": null,
-    "source": "aozora:寒山落木 巻一(card1896)"
+    "status": "posted",
+    "posted_at": "2026-12-26T12:06:55+09:00",
+    "source": "aozora:寒山落木 巻一(card1896)",
+    "channels_posted": {
+      "instagram": {
+        "id": "17939935086142404",
+        "at": "2026-12-26T12:06:55+09:00"
+      }
+    },
+    "media_id": "17939935086142404"
   }
 ]
